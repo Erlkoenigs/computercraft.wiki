@@ -5,10 +5,8 @@ The program can be stopped by breaking the turtle or by pressing and holding str
 This script is useful if you have a lot of ores in your storage, which none of your machines can process. You would have to place and break the ores manually to get the ores drops.
 
 ### Prerequisites
-* It needs fuel in the first slot
-
-### Usage
 * Place a trutle
+* It needs fuel in the first slot
 * To the left of the turtle place an inventory that receives the ore drops
 * Place a machine that places one of the ores in front of the turtle (e.g Minefactorys Block Placer)
 
