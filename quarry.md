@@ -10,3 +10,4 @@ Problems to solve:
 * It only turns left
 * It only creates maximum sized quarrys
 * Materials have to be put in manually and into specific slots
+* Mined Items are collected inside the turtles inventory
