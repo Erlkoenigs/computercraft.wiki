@@ -4,7 +4,7 @@ The program can be stopped by breaking the turtle or by pressing and holding str
 ### Usecase
 This script is useful if you have a lot of ores in your storage, which none of your machines can process. You would have to place and break the ores manually to get the ores drops.
 
-### Prerequisites
+### Usage
 * Place a trutle
 * It needs fuel in the first slot
 * To the left of the turtle place an inventory that receives the ore drops
