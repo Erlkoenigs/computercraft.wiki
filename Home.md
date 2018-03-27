@@ -1,2 +1,2 @@
-Welcome to Wiki for my Computercraft scripts!
+Welcome to the Wiki for my Computercraft scripts!
 
