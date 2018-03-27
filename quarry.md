@@ -1,6 +1,6 @@
 This script makes the turtle place Land Marks in a 63 by 63 square. This is needed for a maximum size Buildcraft Quarry.
 
-### Prerequisites
+### Usage
 * The turtle has to be set on one of the corners of the area you want to mark.
 * It will always turn left, thus it will create the square of Land Marks to the front left of its starting point.
 * In the first slot (upper left) it needs fuel (e.g. coal).
