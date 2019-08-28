@@ -1,5 +1,7 @@
 This script will create 1x2 strips. They will all be on the same height with three blocks in between them.
 
+Strip mining in minecraft is a way to efficiently search for ores in a certain area underground. Ore veins are randomly spawned underground at world creation. To find them in an area underground, parallel tunnels (or strips) are created instead of digging out the complete volume. 
+
 ### Usage
 * place the turtle in front of the first strip you want to dig
 * fill its first inventory slot with fuel and its secon inventory slot with torches
