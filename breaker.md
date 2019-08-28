@@ -6,7 +6,7 @@ This script can be used to break ores to get the ore drops, in case no other ava
 
 ### Usage
 * Place a trutle
-* It needs fuel in the first slot
+* It needs fuel in the first slot --does it?
 * To the left of the turtle place an inventory that receives the ore drops
 * Place a machine that places one of the ores in front of the turtle (e.g Minefactorys Block Placer)
 
