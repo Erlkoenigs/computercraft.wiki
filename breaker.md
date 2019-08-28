@@ -2,7 +2,7 @@ With this script the turtle won't move. It will break the block in front of it a
 The program can be stopped by breaking the turtle or by pressing and holding ctrl + t.
 
 ### Usecase
-This script is useful if you have a lot of ores in your storage, which none of your machines can process. You would have to place and break the ores manually to get the ores drops.
+This script can be used to break ores to get the ore drops, in case no other available machine can process the raw ores.
 
 ### Usage
 * Place a trutle
