@@ -1,5 +1,5 @@
 With this script the turtle won't move. It will break the block in front of it and once its inventory is full, it will turn to the left and drop out the mined materials. If it needs fuel, it will refuel.
-The program can be stopped by breaking the turtle or by pressing and holding strg + t.
+The program can be stopped by breaking the turtle or by pressing and holding ctrl + t.
 
 ### Usecase
 This script is useful if you have a lot of ores in your storage, which none of your machines can process. You would have to place and break the ores manually to get the ores drops.
