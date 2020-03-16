@@ -11,7 +11,7 @@ Strip mining in minecraft is a way to efficiently search for ores in a certain a
 * every time the turtles inventory is full it will return to the item chest and empty its inventory. After that it will fill its fuel slot at the fuel chest and then fill its torch slot at the torch chest. When it can't empty its inventory or can't fill its fuel of torch slots to the maximum it will wait until it can
 * on its way back out of a created strip it will scan for ores and mine the detected veins
 * After the start of the program the turtle will ask for three parameters: 
-    * direction: the direction in which new strips will be created
+    * direction: the direction in which new strips will be created (left or right)
     * number of strips: the number of strips that will be created
     * strip length: the length of the strips that will be created
 
